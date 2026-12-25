@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelrhman Ahmed Mohamed Gamal - CV</title>
+<meta name="description" content="CV: medical student, clinical software and research tools.">
+<style>
+  :root{
+    --ink:#15171b;
+    --muted:#5c6472;
+    --rule:#d7dbe2;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:46rem;
+    margin:0 auto;
+    padding:clamp(20px,5vw,44px) clamp(18px,5vw,40px) clamp(36px,8vw,64px);
+  }
+  header{border-bottom:1px solid var(--rule);padding-bottom:1rem}
+  h1{
+    margin:0 0 .35rem;
+    font-size:clamp(1.42rem,5.2vw,1.8rem);
+    line-height:1.18;
+    letter-spacing:.03em;
+    font-weight:700;
+    overflow-wrap:break-word;
+  }
+  .tagline{margin:0 0 .7rem;color:var(--muted);font-size:clamp(.95rem,3.6vw,1.06rem)}
+  .contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.3rem 1.1rem;
+    margin:0;
+    font-size:.95rem;
+    color:var(--muted);
+  }
+  .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+  .contact a:hover{border-bottom-color:var(--ink)}
+  h2{
+    margin:2rem 0 .55rem;
+    padding-bottom:.32rem;
+    border-bottom:1px solid var(--rule);
+    font-size:.8rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+  p{margin:.35rem 0}
+  .profile p{font-size:1.02rem}
+  .entry{margin-top:1.05rem}
+  .entry:first-of-type{margin-top:.7rem}
+  .entry-head{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.1rem .8rem;
+    align-items:baseline;
+    justify-content:space-between;
+  }
+  h3{margin:0;font-size:1rem;line-height:1.3;font-weight:700}
+  .meta{margin:0;font-size:.86rem;color:var(--muted);white-space:nowrap}
+  .note{margin:.1rem 0 0;font-size:.9rem;color:var(--muted)}
+  ul{margin:.35rem 0 0;padding-left:1.15rem}
+  li{margin:.22rem 0}
+  li::marker{color:var(--muted)}
+  a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+  a:hover{border-bottom-color:var(--ink)}
+  .lead{margin:.4rem 0 .2rem;font-size:.9rem;color:var(--muted)}
+  .foot{margin-top:1.6rem;font-size:.86rem;color:var(--muted);font-style:italic}
+  .skills li{margin:.4rem 0}
+  .skills b{font-weight:700}
+
+  @media print{
+    @page{size:A4;margin:13mm 14mm}
+    body{font-size:9.7pt;line-height:1.34}
+    .page{max-width:none;margin:0;padding:0}
+    h1{font-size:17pt}
+    .tagline{font-size:10.5pt;margin-bottom:.35rem}
+    .contact{font-size:9pt}
+    h2{margin:9pt 0 4pt;font-size:8pt;letter-spacing:.12em}
+    .profile p{font-size:9.7pt}
+    .entry{margin-top:6.5pt;break-inside:avoid}
+    .entry-head{break-inside:avoid}
+    h3{font-size:10pt}
+    .meta,.note,.lead{font-size:8.4pt}
+    ul{margin-top:2.5pt;break-inside:avoid}
+    li{margin:1.4pt 0}
+    a{border-bottom:none;text-decoration:none;color:#000}
+    .foot{margin-top:8pt;font-size:8.4pt}
+    .no-print{display:none}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>ABDELRHMAN AHMED MOHAMED GAMAL</h1>
+    <p class="tagline">Medical student &middot; clinical software and research tools</p>
+    <p class="contact">
+      <span>Egypt</span>
+      <!-- phone: delete this one line if he wants the number off the page -->
+      <a href="tel:+201091856006">+20 109 185 6006</a>
+      <a href="https://github.com/abdelerhman12a">github.com/abdelerhman12a</a>
+    </p>
+  </header>
+
+  <section class="profile">
+    <h2>Profile</h2>
+    <p>Third-year medical student at Zagazig National University. I specify, direct and test clinical and research software, and it ships: a clinic booking and management platform, a 3D clinical simulation game, a CNS drug-discovery dashboard, and a public falsification audit of published EEG anaesthesia models. Implementation is AI-assisted; the requirements, the clinical decisions and the acceptance tests are mine.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Zagazig National University, Faculty of Medicine</h3>
+        <p class="meta">Egypt &middot; 2026&ndash;27</p>
+      </div>
+      <p>Third-year medical student. Modules include Infection &amp; Immunity (bacteriology, virology, parasitology), Primary Care, Community Medicine, Psychology, radiology and clinical practicals, assessed by TBL, OSPE and station examinations.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>STEM secondary school</h3>
+        <p class="meta">Egypt</p>
+      </div>
+      <p>Project-based science and mathematics curriculum.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Falsification audit of published CNS/EEG anaesthesia models</h3>
+        <p class="meta">2026</p>
+      </div>
+      <p class="note">Public repository, report v1.3</p>
+      <ul>
+        <li>Rebuilt every number in the report from scripts and measured the published models against recorded surgical EEG (VitalDB, CC BY 4.0) instead of reviewing them on paper. Four numbered versions kept, with a changelog.</li>
+        <li>The published Liley amplitude column falls 28 times short of the observed delta swing and its 1/f moves in the wrong direction; only 23-37% of the within-maintenance swing follows concentration; a frozen CBraMod probe did not beat four band powers (0.608 vs 0.553, p = 0.07).</li>
+        <li>Withdrew the sevoflurane headline after a controlled re-run, as a named section of the report rather than a footnote, and added a positive control so the harness can also pass a real signal.</li>
+        <li><a href="https://github.com/abdelerhman12a/eeg-concentration-response-validation">github.com/abdelerhman12a/eeg-concentration-response-validation</a></li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Melanoma AI diagnostic accuracy</h3>
+        <p class="meta">2026</p>
+      </div>
+      <p class="note">University research group</p>
+      <ul>
+        <li>Coordinating member of a review comparing vision-transformer and CNN models with dermatologists. Produced the search and screening log (1,905 PubMed records) and the analysis plan (QUADAS-2, bivariate random-effects SROC) for the group's registered protocol.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <p class="lead">Live and openable; every link opens without an account.</p>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Ayadati Halan &middot; clinic booking and management platform</h3>
+        <p class="meta"><a href="https://ayadatihalan.com">ayadatihalan.com</a></p>
+      </div>
+      <ul>
+        <li>Booking, reception queue, doctor and patient portals in Arabic and English, built around a private clinic's workflow; currently a pilot build, not yet taking real patient data.</li>
+        <li>Arabic clinic-reply assistant: Qwen2.5-3B LoRA fine-tune on 1,773 synthetic patient questions with a held-out set of 585. Intent 4.6% to 94.5%, hand-off to staff 70.3% to 93.7%, safety 87.7% to 97.3%, composite 53.2% to 95.9%. Not yet live with patients.</li>
+        <li>Browser-only scribe that turns a recorded consultation into a structured draft with nothing uploaded: <a href="https://abdelerhman12a.github.io/ayadati-scribe/">abdelerhman12a.github.io/ayadati-scribe</a></li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Mutaba &middot; monthly inspection platform</h3>
+        <p class="meta"><a href="https://mutaba-eight.vercel.app">mutaba-eight.vercel.app</a></p>
+      </div>
+      <ul>
+        <li>Built for a Quran-education directorate in Sharqia: 17 departments, 1,248 office records and about 1,290 accounts across keeper, supervisor and admin roles.</li>
+        <li>Monthly report with photo evidence and location, reviewer approval that reopens on edit, one report per office per month, duplicate-photo detection and login rate limiting.</li>
+        <li>Daily automated database dump to git and Drive, plus a keep-alive that stops the free tier pausing.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>NeuroVirtus &middot; CNS drug-repurposing dashboard</h3>
+        <p class="meta"><a href="https://neurovirtus.onrender.com">neurovirtus.onrender.com</a></p>
+      </div>
+      <ul>
+        <li>FastAPI and PostgreSQL backend, live ClinicalTrials.gov search, MNI152 brain viewer, an open EEG cohort (88 participants, OpenNeuro ds004504) and 95 GWAS associations, each figure labelled with its source.</li>
+        <li>Directed the audit that separated what works from what was claimed: the ADMET values and the discovery model are now labelled as examples, not results.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>MedSim Quest &middot; 3D clinical simulation game</h3>
+        <p class="meta"><a href="https://medsim-quest.vercel.app/">medsim-quest.vercel.app</a></p>
+      </div>
+      <ul>
+        <li>Open-source three.js game: history, examination, tests, diagnosis and management, with branching consequences, vitals and case-specific signs on a 3D patient.</li>
+        <li>Cases written from the Infection &amp; Immunity textbook with page references, built as a safe place to make mistakes rather than a right-answer quiz.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Study platform for my class &middot; question banks and exam mode</h3>
+        <p class="meta"><a href="https://abdelerhman12a.github.io/micro-mcq-pdf9-38/index-weeks.html">abdelerhman12a.github.io/micro-mcq-pdf9-38</a></p>
+      </div>
+      <ul>
+        <li>Question banks for every week of the module with book and page references, exam-mode sets with seat-number login, one attempt and grades exported to a sheet, and station pages for practical exams.</li>
+        <li>A course doctor used one section as a class assessment, with a 49-student roster.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other work</h2>
+    <ul>
+      <li><b>IUS-Nav (Wareed) &middot; ultrasound-guided vascular access trainer:</b> phantom cases scored by needle-tip-to-vein-centre error in mm, with a supervisor report; the same engine registers pre-operative imaging to intraoperative ultrasound, validated on 22 of 23 RESECT cases at 1.30 mm target registration error. Research prototype, not a medical device. <a href="https://abdelerhman12a.github.io/ius-nav-viewer/">abdelerhman12a.github.io/ius-nav-viewer</a></li>
+      <li><b>SignHealth EG &middot; Egyptian Sign Language emergency communication aid:</b> offline-first triage phrases for deaf patients, no patient identifiers stored. <a href="https://abdelerhman12a.github.io/signhealth/">abdelerhman12a.github.io/signhealth</a></li>
+      <li><b>Naseej &middot; study twin:</b> ranks sources from Europe PMC, OpenAlex and Wikipedia and turns them into a study pack with cited points, cards and a quiz. <a href="https://abdelerhman12a.github.io/naseej-twin/">abdelerhman12a.github.io/naseej-twin</a></li>
+      <li><b>AeroScope &middot; borescope blade and crack inspection records (private):</b> blade counting, defect measurement, AMM disposition and a PDF record, plus an audit of a published detector on AeBAD-S that reproduced AUROC 0.620 against 0.710 published and measured recall 0.215, leaving 78% of defects missed.</li>
+      <li><b>Earlier:</b> Ara-AD, an Arabic speech-based Alzheimer's screening platform (2026, <a href="https://github.com/abdelerhman12a/Ara-AD-dignosis">github.com/abdelerhman12a/Ara-AD-dignosis</a>); S.E.F.A.Y, an Arduino fire-fighting car built as a school team project (2022, <a href="https://github.com/abdelerhman12a/TEAM-S.E.F.A.Y">github.com/abdelerhman12a/TEAM-S.E.F.A.Y</a>).</li>
+    </ul>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><b>Clinical:</b> clinical case and MCQ design with source and page references; OSPE, TBL and station-format assessment design; checking clinical logic and thresholds against published sources.</li>
+      <li><b>Technical:</b> Python and JavaScript/TypeScript (reading, testing and debugging AI-written code); Git and GitHub; Vercel, Supabase, Firebase, Render and Cloudflare; FastAPI and PostgreSQL; three.js; Blender modelling, rigging and animation; Colab and Kaggle; NotebookLM; ffmpeg and Remotion.</li>
+      <li><b>Languages:</b> Arabic (native); English (medical coursework, technical writing).</li>
+    </ul>
+    <p class="foot">Every project above was built with no budget: free tiers, open-source components and no paid services.</p>
+  </section>
+
+</main>
+</body>
+</html>
